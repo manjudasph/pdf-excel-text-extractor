@@ -1,0 +1,25 @@
+1Sub Total 4,000.00
+Discount (-) 20.00
+Standard Rate (5%) 199.00
+Total AED4,179.00Date : 06 Mar 2025
+VAT No. : 100000232378912Cube Innovators Technologies
+#201, Hadi Plaza Building
+Al Rigga Dubai 117612
+United Arab Emirates
+TRN 100362624700003PURCHASE ORDER
+# PO-00012
+Vendor Address  
+Wild Berries L.L.C
+Al Ras
+ Dubai
+United Arab Emirates
+TRN 100000232378912
+ Deliver To
+Cube Innovators Technologies L.
+L.C
+#201, Hadi Plaza Building
+Al Rigga Dubai 117612
+United Arab Emirates
+TRN 100362624700003
+# Item & Description Qty Rate Tax % Tax Amount
+1  Pistachio (1 Kg) 100.00 40.00 5.00 199.00 4,000.00

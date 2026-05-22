@@ -1,0 +1,25 @@
+1Sub Total 150.00
+Discount (-) 20.00
+Standard Rate (5%) 6.50
+Total AED136.50Date : 06 Mar 2025
+VAT No. : 100000232378912Cube Innovators Technologies
+#201, Hadi Plaza Building
+Al Rigga Dubai 117612
+United Arab Emirates
+TRN 100362624700003PURCHASE ORDER
+# PO-00011
+Vendor Address  
+Wild Berries L.L.C
+Al Ras
+ Dubai
+United Arab Emirates
+TRN 100000232378912
+ Deliver To
+Cube Innovators Technologies L.
+L.C
+#201, Hadi Plaza Building
+Al Rigga Dubai 117612
+United Arab Emirates
+TRN 100362624700003
+# Item & Description Qty Rate Tax % Tax Amount
+1 Dry Almonds (500g) 10.00 15.00 5.00 6.50 150.00
